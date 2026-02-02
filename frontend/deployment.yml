@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: mamunurrashid123/devops-radar:858caff
+          image: mamunurrashid123/devops-radar:007500d
           ports:
             - containerPort: 80
 ---
